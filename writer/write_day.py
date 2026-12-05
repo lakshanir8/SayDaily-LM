@@ -99,7 +99,7 @@ def main():
     opens = [l["text"].split()[0].lower() for l in lines]
     log.append({"day_check": {"duplicate_openers": sorted({o for o in opens if opens.count(o) > 1}),
                               "topics_written": len(lines), "topics_picked": len(picks)}})
-    DATA.mkdir(exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
     day_file.write_text(json.dumps({"date": a.date, "lines": lines}, ensure_ascii=False, indent=2))
     if not os.environ.get("OUT_DIR"):   # test runs never touch index.json
         idx_p = DATA / "index.json"
