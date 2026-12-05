@@ -1,0 +1,109 @@
+{
+  "_note": "Edit freely. 'reject' lists auto-reject a line; 'review' patterns send it to you for a manual look.",
+  "reject": {
+    "ai_cliches": [
+      "in today's",
+      "it's a reminder",
+      "it is a reminder",
+      "game-changer",
+      "game changer",
+      "delve",
+      "navigate the",
+      "landscape of",
+      "at the end of the day",
+      "buckle up",
+      "let that sink in",
+      "unlock",
+      "dive into",
+      "tapestry",
+      "testament to",
+      "in a world where",
+      "paradigm shift",
+      "ever-evolving",
+      "here's the thing",
+      "the truth is",
+      "food for thought",
+      "remains to be seen"
+    ],
+    "activist_jargon": [
+      "problematic",
+      "intersectional",
+      "intersectionality",
+      "decolonise",
+      "decolonize",
+      "microaggression",
+      "toxic masculinity",
+      "privilege check",
+      "check your privilege",
+      "safe space",
+      "trigger warning",
+      "allyship",
+      "marginalised communities",
+      "marginalized communities",
+      "systemic oppression",
+      "lived experience",
+      "centre the voices",
+      "center the voices",
+      "unpack this",
+      "hold space",
+      "performative"
+    ],
+    "name_calling_labels": [
+      "libtard",
+      "sickular",
+      "presstitute",
+      "bhakt",
+      "andhbhakt",
+      "urban naxal",
+      "khangress",
+      "pappu",
+      "feku",
+      "godi media",
+      "anti-national",
+      "traitor"
+    ],
+    "clickbait_and_forwards": [
+      "forwarded as received",
+      "media won't tell you",
+      "media will not tell you",
+      "share before it is deleted",
+      "wake up india",
+      "wake up people",
+      "100% proof",
+      "they don't want you to know",
+      "breaking:",
+      "shocking truth",
+      "you won't believe",
+      "must read",
+      "viral"
+    ],
+    "format": [
+      "#",
+      "http",
+      "www."
+    ]
+  },
+  "review_patterns": [
+    "\\b(should|must) be (killed|hanged|deported|wiped out|jailed)\\b",
+    "\\bgo back to\\b",
+    "\\b(all|every|these)\\s+(muslims|hindus|christians|sikhs|jains|buddhists|dalits|brahmins|north indians|south indians|tamils|biharis)\\b",
+    "\\b(always|never)\\s+(vote|lie|cheat)\\b",
+    "\\b(proves|proof that)\\b"
+  ],
+  "style_rules": {
+    "max_em_dashes": 0,
+    "max_exclamation_marks": 0,
+    "no_all_caps_words_over_3_letters": true,
+    "no_emojis": true,
+    "sentences": [
+      2,
+      3
+    ],
+    "words": [
+      20,
+      70
+    ],
+    "numbers_must_appear_in_snippet": true
+  },
+  "hard_rule_for_you": "Reject anything that states a claim about a named person, party or community that is not in the snippet. Opinions about policies are fine; invented facts and sweeping statements about groups are not."
+}

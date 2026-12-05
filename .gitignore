@@ -1,0 +1,5 @@
+model.gguf
+*.gguf
+*.safetensors
+*.bin
+__pycache__/

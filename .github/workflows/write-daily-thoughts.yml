@@ -1,0 +1,38 @@
+name: write-daily-thoughts
+on:
+  # schedule paused until line quality passes review (cron: "30 0 * * *" = 06:00 IST)
+  workflow_dispatch:
+    inputs:
+      date: { description: "YYYY-MM-DD (blank = today IST)", required: false }
+permissions:
+  contents: write
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Cache model
+        id: mc
+        uses: actions/cache@v4
+        with:
+          path: model.gguf
+          key: model-qwen2.5-1.5b-instruct-q4_k_m
+      - name: Download base model (public, free)
+        if: steps.mc.outputs.cache-hit != 'true'
+        run: curl -L --fail --retry 4 -o model.gguf https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf
+      - name: Install
+        run: |
+          pip install feedparser
+          pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - name: Write day
+        working-directory: writer
+        env: { MODEL_PATH: ../model.gguf }
+        run: python write_day.py ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+      - name: Commit
+        run: |
+          git config user.name thoughts-bot && git config user.email thoughts-bot@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || (git commit -m "Thoughts: daily lines" && git push)

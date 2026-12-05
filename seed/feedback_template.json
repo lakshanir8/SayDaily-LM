@@ -1,0 +1,23 @@
+{
+  "_how_to_use": "Empty on purpose: favourites and copies only exist once the page is live. Fill via the export button (Phase 4, Option A). Edit 'line_edited' to make each saved line sound exactly like you before retraining.",
+  "exported": "YYYY-MM-DD",
+  "favourites": [
+    {
+      "id": "2026-12-03#0",
+      "topic": "Finance",
+      "stance": "approving",
+      "headline": "",
+      "snippet": "",
+      "line": "",
+      "line_edited": "",
+      "action": "favourite"
+    }
+  ],
+  "copied": [],
+  "rejected_candidates": [
+    {
+      "id": "2026-12-03#1",
+      "line": "A line you disliked, kept as a negative example for DPO."
+    }
+  ]
+}

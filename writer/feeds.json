@@ -1,0 +1,195 @@
+{
+ "_policy": "Allowed per owner standing rules: PIB, PRS, Sansad, Dinamalar, Swarajya, X (manual). Owner OK'd Dec 5 20:35: Phys.org, ScienceDaily, mostlyeconomics.wordpress.com. Owner said NO to Mint and Cricinfo (blocked). Google News is accepted with the blocklist.",
+ "blocked_domains": [
+  "thehindu.com",
+  "thehindubusinessline.com",
+  "timesofindia.indiatimes.com",
+  "indiatimes.com",
+  "economictimes.indiatimes.com",
+  "scroll.in",
+  "thenewsminute.com",
+  "bbc.com",
+  "bbc.co.uk"
+ ],
+ "pending_owner_ok_source_names": [],
+ "blocked_source_names": [
+  "The Hindu",
+  "The Hindu BusinessLine",
+  "BusinessLine",
+  "Business Line",
+  "The Hindu Business Line",
+  "Times of India",
+  "The Economic Times",
+  "Economic Times",
+  "Scroll.in",
+  "Scroll",
+  "The News Minute",
+  "BBC",
+  "BBC News",
+  "Navbharat Times",
+  "Maharashtra Times",
+  "Livemint",
+  "Mint",
+  "ESPNcricinfo",
+  "Cricinfo"
+ ],
+ "topics": {
+  "Finance": {
+   "feeds": [
+    {
+     "gn": "headlines/section/topic/BUSINESS"
+    },
+    {
+     "url": "https://mostlyeconomics.wordpress.com/feed/",
+     "label": "commentary"
+    }
+   ],
+   "status": "tested"
+  },
+  "Tech": {
+   "feeds": [
+    {
+     "gn": "headlines/section/topic/TECHNOLOGY"
+    },
+    {
+     "url": "https://hnrss.org/frontpage"
+    }
+   ],
+   "status": "tested"
+  },
+  "Knowledge": {
+   "feeds": [
+    {
+     "url": "https://www.nasa.gov/feed/"
+    },
+    {
+     "url": "https://phys.org/rss-feed/"
+    },
+    {
+     "url": "https://www.sciencedaily.com/rss/top/science.xml"
+    },
+    {
+     "gn": "headlines/section/topic/SCIENCE"
+    }
+   ],
+   "status": "tested"
+  },
+  "Education": {
+   "feeds": [
+    {
+     "gn": "search?q=NEET+OR+JEE+OR+scholarship+OR+university+India+when:2d"
+    }
+   ],
+   "status": "tested"
+  },
+  "Chennai": {
+   "feeds": [
+    {
+     "gn": "search?q=Chennai+when:2d"
+    },
+    {
+     "url": "https://www.dinamalar.com/rss.xml",
+     "translate": "ta"
+    }
+   ],
+   "status": "tested"
+  },
+  "Hindu": {
+   "feeds": [
+    {
+     "gn": "search?q=temple+OR+festival+OR+panchangam+Tamil+Nadu+when:2d"
+    },
+    {
+     "url": "https://swarajyamag.com/feed"
+    }
+   ],
+   "status": "tested"
+  },
+  "Fun": {
+   "feeds": [
+    {
+     "gn": "headlines/section/topic/ENTERTAINMENT"
+    }
+   ],
+   "status": "tested"
+  },
+  "Skill": {
+   "feeds": [],
+   "status": "NEEDS OWNER SOURCES"
+  },
+  "Self-help": {
+   "feeds": [],
+   "status": "NEEDS OWNER SOURCES"
+  },
+  "Health": {
+   "feeds": [
+    {
+     "gn": "headlines/section/topic/HEALTH"
+    }
+   ],
+   "status": "tested"
+  },
+  "Startups": {
+   "feeds": [
+    {
+     "gn": "search?q=India+startup+funding+when:2d"
+    }
+   ],
+   "status": "tested"
+  },
+  "Auto": {
+   "feeds": [
+    {
+     "gn": "search?q=India+bike+OR+car+launch+Royal+Enfield+when:2d"
+    }
+   ],
+   "status": "tested"
+  },
+  "Food": {
+   "feeds": [
+    {
+     "gn": "search?q=millet+OR+FSSAI+OR+food+business+India+when:2d"
+    }
+   ],
+   "status": "tested"
+  },
+  "Travel": {
+   "feeds": [
+    {
+     "gn": "search?q=Tamil+Nadu+OR+Kerala+tourism+OR+railways+when:2d"
+    }
+   ],
+   "status": "tested"
+  },
+  "Policy": {
+   "feeds": [
+    {
+     "pib": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1"
+    }
+   ],
+   "status": "PIB via HTML list; PRS and Sansad have no feed found"
+  },
+  "RSS and Nationalism": {
+   "feeds": [
+    {
+     "gn": "search?q=RSS+Bhagwat+OR+Sangh+when:3d"
+    },
+    {
+     "url": "https://swarajyamag.com/feed",
+     "label": "commentary"
+    }
+   ],
+   "status": "tested",
+   "note": "Swarajya items are labelled commentary"
+  },
+  "Netaji": {
+   "feeds": [
+    {
+     "gn": "search?q=Netaji+Subhas+Chandra+Bose+when:7d"
+    }
+   ],
+   "status": "tested",
+   "skip_if_empty": true
+  }
+ }
+}
