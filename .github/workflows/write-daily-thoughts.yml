@@ -38,4 +38,4 @@ jobs:
         run: |
           git config user.name thoughts-bot && git config user.email thoughts-bot@users.noreply.github.com
           git add data data_test
-          git diff --cached --quiet || (git commit -m "Thoughts: daily lines" && git push)
+          git diff --cached --quiet || (git commit -m "Thoughts: daily lines" && git pull --rebase -q && git push)
