@@ -6,3 +6,6 @@
 - seed/: banned phrases, feedback template, the 30 synthetic raw lines (never counted as the owner's voice).
 - Not in this repo by design: private reference material and the owner's own writing (kept off the public repo).
 Open: model download is in the workflow (Hugging Face, cached); Tamil translation (IndicTrans2) not built or tested; GN feeds give headlines only (no snippet).
+
+## Data attribution
+v2b stage A uses sentences from [agentlans/high-quality-english-sentences](https://huggingface.co/datasets/agentlans/high-quality-english-sentences) (ODC-By 1.0, built from C4 and FineWeb). Loaded from Hugging Face at run time, not stored in this repo.
