@@ -1,0 +1,582 @@
+[
+ {
+  "topic": "Finance",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "It's not just a business dispute, it's about the brand. Tata is more than a company, it's an identity. The FM must be careful and swift to keep Tata strong and respected."
+ },
+ {
+  "topic": "Finance",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The FM has a point. The Tata group is a giant, but it's not like they're an international corporation without local issues to address. They can't afford to let the brand be tarnished by personal disputes on their own turf."
+ },
+ {
+  "topic": "Finance",
+  "cand": 4,
+  "problems": [
+   "sentences:4"
+  ],
+  "text": "The Tata group is a big tent, and it will take all the threads to untangle this. The brand is too important for any disruption. It can\u2019t be handled through legal battles or public relations PR stunts. If someone says there\u2019s no compromise possible without hurting the brand, then we may have to look at other options that don't involve a court battle."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 0,
+  "problems": [
+   "words:80",
+   "sentences:4",
+   "name_not_in_source:Mercury"
+  ],
+  "text": "The story of a spacecraft's first day is a tale of perseverance and pioneering spirit. MESSENGER, an explorer of the cosmos, embarked on its journey with a sense of urgency to uncover the mysteries of our solar system. Each new day brought more knowledge about Mercury, each image revealing another piece of this celestial puzzle. It was not just the spacecraft's first day; it was humanity's first step into the unknown, and every step was marked by curiosity and exploration."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 1,
+  "problems": [
+   "sentences:4",
+   "name_not_in_source:Mercury",
+   "claim_not_in_source:billions"
+  ],
+  "text": "Today\u2019s APOD, MESSENGER\u2019s First Day, shows a beautiful image of our celestial neighbor. This mission to Mercury was not easy or fast, as it took seven years and billions of dollars to complete it. But the results are worth waiting for. It is slow, careful work that builds on what we already know."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 2,
+  "problems": [
+   "dash",
+   "allcaps",
+   "name_not_in_source:Mercury",
+   "name_not_in_source:Earth"
+  ],
+  "text": "It\u2019s the first day of a mission that will last years, and I am proud to be part of it. MESSENGER is not just sending instruments into space, it is sending scientists, engineers, astronauts \u2013 all people with dreams in their eyes. Every step towards orbiting Mercury is one more dream closer to reality for us here on Earth."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 3,
+  "problems": [
+   "claim_not_in_source:every year",
+   "claim_not_in_source:everyone"
+  ],
+  "text": "Every day is a new start, and every year seems to be the best. I know this because it's true for my life, and it should be true for everyone else's too. Let's dream big and let our dreams take us where they will."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 4,
+  "problems": [
+   "allcaps",
+   "words:82",
+   "sentences:6"
+  ],
+  "text": "The sky above is a picture book. Each night, I open the APOD archive and find my own adventure in space. A new day brings another view of our universe. The images are like books on a shelf, each one telling a story about what we see at that moment in time. Every new image adds a little more to our knowledge, expanding our understanding of how everything works together. It's not just a book, it is my window into the cosmos."
+ },
+ {
+  "topic": "Knowledge",
+  "skipped": true
+ },
+ {
+  "topic": "Education",
+  "cand": 0,
+  "problems": [
+   "sentences:4"
+  ],
+  "text": "It's a sad fact that I haven't been back to the university in years. But when I do, it feels like home. The old library is still there, and so are some of my classmates from the past. It reminds me how far we've come together."
+ },
+ {
+  "topic": "Education",
+  "cand": 1,
+  "problems": [
+   "sentences:1",
+   "name_not_in_source:India\u2019s"
+  ],
+  "text": "I am proud of the young minds who will be shaping India\u2019s future, and I hope this competition inspires them to continue their excellence."
+ },
+ {
+  "topic": "Education",
+  "cand": 2,
+  "problems": [
+   "banned:testament to",
+   "words:19",
+   "sentences:1",
+   "no_first_person"
+  ],
+  "text": "The competition was held in the university's auditorium, a testament to its commitment to legal education and community service."
+ },
+ {
+  "topic": "Education",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The competition was a big win for the Christ University team, who used their creativity and hard work to come out on top. The event helped them gain valuable experience in legal advocacy and prepared them for future challenges."
+ },
+ {
+  "topic": "Education",
+  "cand": 4,
+  "problems": [
+   "allcaps"
+  ],
+  "text": "The CHRIST University is once again hosting the prestigious Vijay Sondhi Memorial Moot Court Competition. The competition aims to provide young lawyers with a platform to hone their debating skills and build their resumes. I'm proud to see this tradition continuing at such an esteemed institution."
+ },
+ {
+  "topic": "Education",
+  "skipped": true
+ },
+ {
+  "topic": "Hindu",
+  "cand": 0,
+  "problems": [
+   "name_not_in_source:India"
+  ],
+  "text": "The PM Modi is on a mission to make India great again. A little spiritual uplift can't hurt, and I have faith that the government will keep its promise. The people of Tamil Nadu are lucky to see their leader so close."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 1,
+  "problems": [
+   "name_not_in_source:Hindu",
+   "name_not_in_source:India"
+  ],
+  "text": "A Hindu ruler offers prayers at a temple, and I don't know if it is for me or for all of India. A new year's prayer can change the face of a nation. Modi is on the right path, but he knows no country changes overnight."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 2,
+  "problems": [
+   "name_not_in_source:Prime",
+   "name_not_in_source:Minister",
+   "name_not_in_source:India",
+   "no_first_person"
+  ],
+  "text": "It's a day of national pride and spiritual devotion. The Prime Minister is set to visit Tamil Nadu, offering prayers at Tiruparankundram temple, symbolizing the bond between India and its people."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 3,
+  "problems": [
+   "name_not_in_source:Prime",
+   "name_not_in_source:Minister",
+   "name_not_in_source:Hindu"
+  ],
+  "text": "The Prime Minister is making a spiritual journey to Tamil Nadu, which I think shows how serious about his faith he is. The Tiruparankundram temple is an important pilgrimage site for the Hindu community, and visiting it would be a way of showing respect to those who have made this land their home. It is a small gesture, but big in its significance."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 4,
+  "problems": [
+   "claim_not_in_source:history",
+   "no_first_person"
+  ],
+  "text": "It is time for PM Modi to visit the land of his ancestors, and pray at a holy site. It is not just another pilgrimage, it is a return to roots, which makes the trip all the more meaningful. A country's people should have the right to honor their culture and history."
+ },
+ {
+  "topic": "Hindu",
+  "skipped": true
+ },
+ {
+  "topic": "Tech",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The release date is this month, and the features are as deep as you can dive. It's time for players to go back in space with the game that made Minecraft popular."
+ },
+ {
+  "topic": "Tech",
+  "cand": 1,
+  "problems": [
+   "sentences:4",
+   "number_not_in_source:1",
+   "number_not_in_source:2",
+   "number_not_in_source:3",
+   "no_first_person"
+  ],
+  "text": "The release date was not given, but the features are: 1. Improved graphics and visuals, 2. New gameplay modes like \"Minecraft Deep Freeze,\" where players can explore underground caves and mineshafts to gather resources for their next expedition, and 3. Enhanced multiplayer support with new matchmaking systems."
+ },
+ {
+  "topic": "Tech",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The Minecraft world is about to get even deeper and more expansive. The new \"Deep Freeze\" mode will give players the freedom to explore an endless cavern, while also offering a wide range of biomes that can be used for building. The release date is coming soon, so grab your gear and hit the mines."
+ },
+ {
+  "topic": "Tech",
+  "cand": 3,
+  "problems": [
+   "sentences:1",
+   "no_first_person"
+  ],
+  "text": "The release date for Minecraft Deep Freeze is this month, bringing new features and improvements to the world of survival and creativity."
+ },
+ {
+  "topic": "Tech",
+  "cand": 4,
+  "problems": [
+   "claim_not_in_source:always"
+  ],
+  "text": "I'm looking forward to the new features and depth of gameplay in Minecraft Deep Freeze. I've always enjoyed exploring and building, so this update sounds like it would keep me busy for a long time."
+ },
+ {
+  "topic": "Tech",
+  "skipped": true
+ },
+ {
+  "topic": "Chennai",
+  "cand": 0,
+  "problems": [
+   "exclaim",
+   "no_first_person"
+  ],
+  "text": "A tiger, a drone search and a rescue centre near Chennai. Sounds like the start of an exciting adventure, doesn't it? Let's hope the tiger stays calm in this high-tech chase!"
+ },
+ {
+  "topic": "Chennai",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The injured tiger, believed to be a male, has been spotted near the rescue center in Chennai. A drone search is underway to locate it and ensure its safety."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 2,
+  "problems": [
+   "claim_not_in_source:everyone",
+   "no_first_person"
+  ],
+  "text": "A tiger escapes from a rescue center near Chennai, and drones are searching for it. This is not news, but if a lion escapes its cage, everyone pays attention. A big cat breaking out of captivity is more unusual than the daily grind of city life."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The injured tiger, a male, is now on its own near the rescue centre in Chennai. The search for it has been underway with a drone."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 4,
+  "problems": [
+   "claim_not_in_source:nobody",
+   "claim_not_in_source:tigers",
+   "no_first_person"
+  ],
+  "text": "A big cat escaped from its sanctuary in a city not known for tigers, and the search is on. This means either no one saw it or nobody knows how close to the city they were. Either way, more people need to be watching these animals now."
+ },
+ {
+  "topic": "Chennai",
+  "skipped": true
+ },
+ {
+  "topic": "Fun",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Eetha, a film starring Shraddha Kapoor, is doing well even before the first show. People are booking tickets early, and it\u2019s already earning 2.52 crore in advance bookings. It seems like people can\u2019t wait to see their favorite star on screen."
+ },
+ {
+  "topic": "Fun",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The Eetha box office is doing even better than the producers expected. It's like a movie that can grow from nothing to something big, and Shraddha Kapoor is making it bigger with her star power. This film has already earned 2.52 crore just before the first show on Saturday."
+ },
+ {
+  "topic": "Fun",
+  "cand": 2,
+  "problems": [
+   "name_not_in_source:Kapoor's",
+   "no_first_person"
+  ],
+  "text": "Eetha, Shraddha Kapoor's film, has already earned over 2.5 crores in advance bookings just days before its release. This is a huge success for the actress and her fans."
+ },
+ {
+  "topic": "Fun",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "A day of anticipation turned into a night of celebration. Shraddha Kapoor\u2019s film, already earning 2.52 crores even before the first show on Saturday, is proving that it has something special to offer. The audience has been waiting for this movie, and now they are excitedly lining up to see it."
+ },
+ {
+  "topic": "Fun",
+  "cand": 4,
+  "problems": [
+   "name_not_in_source:Kapoor's"
+  ],
+  "text": "A day at the movies is an adventure. I just saw Shraddha Kapoor's film grow a little, and it already made 2 crores before anyone even watched it. It must be fun to have so many people in one place for free entertainment."
+ },
+ {
+  "topic": "Fun",
+  "skipped": true
+ },
+ {
+  "topic": "Health",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Eating isn\u2019t the only thing that affects blood sugar. Stress, lack of sleep and even your diet can make your blood sugar levels go up or down. Awareness is key to managing it well."
+ },
+ {
+  "topic": "Health",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The body can be a tricky place to live, with lots of things that make your blood sugar rise. It is not just what you eat, but how much and when. Understanding these hidden triggers might help manage diabetes better."
+ },
+ {
+  "topic": "Health",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Eating isn\u2019t the only thing that affects blood sugar; hidden triggers like stress, sleep, and even the weather can impact your levels. Being aware of these factors is key to managing diabetes effectively."
+ },
+ {
+  "topic": "Health",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Eating isn't the only thing that affects blood sugar. Three hidden triggers you should know are physical activity, stress levels, and sleep quality."
+ },
+ {
+  "topic": "Health",
+  "cand": 4,
+  "problems": [
+   "banned:it's a reminder",
+   "no_first_person"
+  ],
+  "text": "Eating isn't the only thing that affects blood sugar; hidden triggers like stress, sleep, and exercise can significantly impact your blood sugar levels. It's a reminder to keep an eye on all aspects of your health."
+ },
+ {
+  "topic": "Health",
+  "skipped": true
+ },
+ {
+  "topic": "Startups",
+  "cand": 0,
+  "problems": [
+   "sentences:4"
+  ],
+  "text": "I have seen enough of the early days, and I know that now is a time for growth. The acquisition market in India has not slowed down as much as you might think. More startups are looking to buy or be bought than ever before. It's worth your time to watch how it all plays out."
+ },
+ {
+  "topic": "Startups",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Funding and acquisitions in Indian startups this week is a flurry of activity. The startup community seems to be more alive than it has been in years, with plenty of money flowing into the sector. Whether all these deals are good for the ecosystem or just another bubble is harder to say, but there's definitely something exciting happening right now."
+ },
+ {
+  "topic": "Startups",
+  "cand": 2,
+  "problems": [
+   "sentences:1",
+   "no_first_person"
+  ],
+  "text": "The week saw a flurry of funding rounds and acquisitions, as investors and buyers looked to capitalize on the promising startups."
+ },
+ {
+  "topic": "Startups",
+  "cand": 3,
+  "problems": [
+   "banned:unlock",
+   "claim_not_in_source:billions",
+   "no_first_person"
+  ],
+  "text": "This week, Indian startups saw a lot of funding rounds and acquisitions. It was a busy week for the startup community, with deals that could potentially unlock billions in value for companies on both sides of the transaction."
+ },
+ {
+  "topic": "Startups",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "This week has seen a flurry of funding rounds and acquisitions in Indian startups, promising growth for tech companies. It's an exciting time to be following the startup scene."
+ },
+ {
+  "topic": "Startups",
+  "skipped": true
+ },
+ {
+  "topic": "Auto",
+  "cand": 0,
+  "problems": [
+   "name_not_in_source:SUV",
+   "no_first_person"
+  ],
+  "text": "The BMW iX4, a sleek electric SUV, is on the horizon. Soon, it will be ready to roll and show off its cutting-edge technology."
+ },
+ {
+  "topic": "Auto",
+  "cand": 1,
+  "problems": [
+   "name_not_in_source:SUV"
+  ],
+  "text": "BMW's latest electric SUV, the iX4, has been given a patent in India. This could be a strong indication that its launch is on the cards soon, and it might bring some new features or improvements to our roads."
+ },
+ {
+  "topic": "Auto",
+  "cand": 2,
+  "problems": [
+   "name_not_in_source:Indian",
+   "name_not_in_source:India's",
+   "no_first_person"
+  ],
+  "text": "BMW iX4 may be a hot topic in the auto world, but Indian customers are just as eager to buy it. Once the patent is granted and the car is launched on the market, it will be all over India's roads soon."
+ },
+ {
+  "topic": "Auto",
+  "cand": 3,
+  "problems": [
+   "name_not_in_source:SUV",
+   "no_first_person"
+  ],
+  "text": "BMW iX4's patent is not news, but the launch date is. Patented or not, it's a big deal if you're building an electric SUV in India. The timing shows that they are serious about their ambitions."
+ },
+ {
+  "topic": "Auto",
+  "cand": 4,
+  "problems": [
+   "name_not_in_source:Indian",
+   "name_not_in_source:India's",
+   "no_first_person"
+  ],
+  "text": "The BMW iX4 is getting ready to make its Indian debut soon, with a patent on the horizon. This marks a new chapter in India's electric car market."
+ },
+ {
+  "topic": "Auto",
+  "skipped": true
+ },
+ {
+  "topic": "Food",
+  "cand": 0,
+  "problems": [
+   "allcaps",
+   "name_not_in_source:Safety",
+   "name_not_in_source:Standards",
+   "name_not_in_source:Authority",
+   "no_first_person"
+  ],
+  "text": "The Food Safety and Standards Authority of India (FSSAI) is a government agency that ensures the safety and quality of food products. To apply for a FSSAI registration, you need to fill out an application form available on their official website. You'll also have to pay a fee and provide proof of ownership or management."
+ },
+ {
+  "topic": "Food",
+  "cand": 1,
+  "problems": [
+   "allcaps",
+   "name_not_in_source:Safety",
+   "name_not_in_source:Standards",
+   "name_not_in_source:Authority",
+   "name_not_in_source:Aadhaar",
+   "name_not_in_source:PAN",
+   "name_not_in_source:FSSAI's",
+   "no_first_person"
+  ],
+  "text": "The Food Safety and Standards Authority of India (FSSAI) is a regulatory body that ensures food safety and quality in the country. To apply for an FSSAI registration, one must first verify their identity using Aadhaar or PAN card, then submit relevant documents such as business license, bank statement etc., to be processed by FSSAI's online portal."
+ },
+ {
+  "topic": "Food",
+  "cand": 2,
+  "problems": [
+   "name_not_in_source:Safety",
+   "name_not_in_source:Standards",
+   "name_not_in_source:Authority",
+   "no_first_person"
+  ],
+  "text": "The Food Safety and Standards Authority of India (FSSAI) makes it easy for anyone to apply online with a few simple steps. No more paper forms, just a smartphone or computer. Registration is key to ensuring safe food across the country."
+ },
+ {
+  "topic": "Food",
+  "cand": 3,
+  "problems": [
+   "name_not_in_source:Safety",
+   "name_not_in_source:Standards",
+   "name_not_in_source:Authority",
+   "no_first_person"
+  ],
+  "text": "To start a food business in India, you first need to apply for a Food Safety and Standards Authority of India (FSSAI) license. This is the legal document that proves your establishment is fit to sell food products to customers. Online applications are now available through their official website, which simplifies the process significantly."
+ },
+ {
+  "topic": "Food",
+  "cand": 4,
+  "problems": [
+   "allcaps",
+   "no_first_person"
+  ],
+  "text": "The FSSAI registration process is simple, and online. Prepare your documents, pay the fee, wait for approval, and you're done. No more long queues or hidden fees."
+ },
+ {
+  "topic": "Food",
+  "skipped": true
+ },
+ {
+  "topic": "Travel",
+  "cand": 0,
+  "problems": [
+   "name_not_in_source:PM's",
+   "name_not_in_source:India",
+   "no_first_person"
+  ],
+  "text": "The PM's visit is not just a political stop, it is an economic push. Kerala and Tamil Nadu are where the money is, but even if they didn't have the projects, the PM would still be here to show he cares. The real test will be how much of that money stays in India and builds homes, roads and schools."
+ },
+ {
+  "topic": "Travel",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "A visit to the coasts and a boost for local industries are two things that make it all worthwhile. It feels like taking care of your neighbors, which is nice. It's not just about building roads or hospitals, but about making sure they feel cared for and valued."
+ },
+ {
+  "topic": "Travel",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The prime minister's visit to Kerala and Tamil Nadu is a boost for the region, with projects worth around Rs 16,450 crore. It is no small feat to build such infrastructure in these regions. This is not just about building roads or airports; it is about making lives better in areas that need a lot of care."
+ },
+ {
+  "topic": "Travel",
+  "cand": 3,
+  "problems": [
+   "sentences:4"
+  ],
+  "text": "It's like a big push for tourism. Kerala and Tamil Nadu will get new projects, the PM loves to visit these places and it seems he wants to do good. The money is huge, it is what you would call a project of national importance. But I am not sure why he chose March 11th."
+ },
+ {
+  "topic": "Travel",
+  "cand": 4,
+  "problems": [
+   "banned:unlock",
+   "name_not_in_source:Prime",
+   "name_not_in_source:Minister's",
+   "name_not_in_source:India's",
+   "no_first_person"
+  ],
+  "text": "The Prime Minister's visit to Kerala and Tamil Nadu is a chance for India's growth story to be heard loud and clear. These two states are at the heart of the country, and Modi can help unlock their potential through projects worth Rs 16,450 crore. It's another step towards making dreams a reality in this great nation."
+ },
+ {
+  "topic": "Travel",
+  "skipped": true
+ },
+ {
+  "day_check": {
+   "duplicate_openers": [],
+   "topics_written": 1,
+   "topics_picked": 12
+  }
+ }
+]
