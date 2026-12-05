@@ -44,7 +44,7 @@ def grounding_problems(line, headline="", snippet=""):
     for sent in re.split(r"(?<=[.!?])\s+", line.strip()):
         toks = sent.split()
         for tok in toks[1:]:
-            w = tok.strip(".,;:()'\"")
+            w = re.sub(r"['\u2019]s$", "", tok.strip(".,;:()'\"\u2018\u2019\u201c\u201d"))
             if len(w) > 2 and w[0].isupper() and w != "I" and w.lower() not in sl and not w.startswith("I'"):
                 p.append(f"name_not_in_source:{w}")
     for u in UNSUPPORTED:

@@ -4,6 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       date: { description: "YYYY-MM-DD (blank = today IST)", required: false }
+      model_url: { description: "GGUF URL (blank = Qwen2.5-1.5B-Instruct Q4_K_M)", required: false }
+      n_cand: { description: "candidates per topic", required: false, default: "5" }
+      test_dir: { description: "if set, write to data_test/<this> and do not touch index.json", required: false }
 permissions:
   contents: write
 jobs:
@@ -19,20 +22,20 @@ jobs:
         uses: actions/cache@v4
         with:
           path: model.gguf
-          key: model-qwen2.5-1.5b-instruct-q4_k_m
+          key: model-${{ hashFiles('.github/workflows/write-daily-thoughts.yml') }}-${{ inputs.model_url || 'base' }}
       - name: Download base model (public, free)
         if: steps.mc.outputs.cache-hit != 'true'
-        run: curl -L --fail --retry 4 -o model.gguf https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf
+        run: curl -L --fail --retry 4 -o model.gguf "${{ inputs.model_url || 'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf' }}"
       - name: Install
         run: |
           pip install feedparser
           pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
       - name: Write day
         working-directory: writer
-        env: { MODEL_PATH: ../model.gguf }
+        env: { MODEL_PATH: ../model.gguf, N_CAND: "${{ inputs.n_cand || '5' }}", OUT_DIR: "${{ inputs.test_dir && format('../data_test/{0}', inputs.test_dir) || '' }}" }
         run: python write_day.py ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: Commit
         run: |
           git config user.name thoughts-bot && git config user.email thoughts-bot@users.noreply.github.com
-          git add data
+          git add data data_test
           git diff --cached --quiet || (git commit -m "Thoughts: daily lines" && git push)
