@@ -1,0 +1,467 @@
+[
+ {
+  "topic": "Finance",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Resolving the dispute indoors means less public drama and potentially faster results. The Tata brand is too big to risk, so keeping it clean matters more than ever."
+ },
+ {
+  "topic": "Finance",
+  "cand": 1,
+  "problems": [
+   "claim_not_in_source:everyone",
+   "no_first_person"
+  ],
+  "text": "Keeping the Tata brand strong is key, and a resolution without public drama will help. Let's hope they settle this indoors quickly for everyone's sake."
+ },
+ {
+  "topic": "Finance",
+  "cand": 3,
+  "problems": [
+   "name_not_in_source:Indian",
+   "claim_not_in_source:everyone"
+  ],
+  "text": "I hope the Tata dispute is resolved swiftly and amicably. Keeping the brand's reputation intact is crucial for trust in Indian businesses. Let\u2019s solve this indoors before it affects everyone."
+ },
+ {
+  "topic": "Finance",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The finance minister wants the Tata dispute resolved quickly and amicably to keep the brand's integrity intact. It\u2019s about more than money; it\u2019s about trust and reputation in a global market."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 1,
+  "problems": [
+   "allcaps",
+   "name_not_in_source:Mercury"
+  ],
+  "text": "Today's APOD takes us back to 2026, when MESSENGER's first day of orbit around Mercury was captured. Exploring other planets feels like the future, but it starts with these daily snapshots today."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 2,
+  "problems": [
+   "allcaps",
+   "name_not_in_source:Earth"
+  ],
+  "text": "Today\u2019s APOD shows MESSENGER starting its mission, a reminder that every launch is the culmination of years of work and dreams. Space exploration is not just about reaching new places; it's also about leaving our best selves behind on Earth."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 3,
+  "problems": [
+   "claim_not_in_source:always",
+   "no_first_person"
+  ],
+  "text": "The first day of a new mission always feels like a fresh start. MESSENGER\u2019s journey captures both the excitement and the patience needed for great discoveries in space."
+ },
+ {
+  "topic": "Knowledge",
+  "cand": 4,
+  "problems": [
+   "allcaps",
+   "name_not_in_source:Mercury"
+  ],
+  "text": "Seeing the first images from MESSENGER on its mission to orbit Mercury is like looking back at the moon landings. It sparks wonder and reminds us of humanity's unending quest to understand our solar system."
+ },
+ {
+  "topic": "Education",
+  "cand": 0,
+  "problems": [
+   "sentences:1",
+   "name_not_in_source:Hindi",
+   "no_first_person"
+  ],
+  "text": "Dainik Savera is a daily newspaper that aims to promote Hindi and educate the masses, but its real impact lies in how it makes learning accessible through language."
+ },
+ {
+  "topic": "Education",
+  "cand": 1,
+  "problems": [
+   "name_not_in_source:Hindi",
+   "no_first_person"
+  ],
+  "text": "Dainik Savera is a daily newspaper that aims to promote Hindi and education among rural communities. Its efforts in spreading knowledge through the language of the people are commendable."
+ },
+ {
+  "topic": "Education",
+  "cand": 2,
+  "problems": [
+   "sentences:1",
+   "name_not_in_source:Hindi",
+   "no_first_person"
+  ],
+  "text": "Dainik Savera is a daily newspaper that aims to promote Hindi language and culture, bringing important news to the masses in their native tongue."
+ },
+ {
+  "topic": "Education",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Dainik Savera continues to promote simple, effective messages for better health and education in rural areas. Small changes can make a big difference when they stick."
+ },
+ {
+  "topic": "Education",
+  "cand": 4,
+  "problems": [
+   "name_not_in_source:India",
+   "no_first_person"
+  ],
+  "text": "Dainik Savera is a daily initiative to improve rural literacy, aiming to make every household in rural India literate. Progress can be slow, but each word learned is a step forward."
+ },
+ {
+  "topic": "Education",
+  "skipped": true
+ },
+ {
+  "topic": "Hindu",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting a temple is not just about the place, it is about the community and connection. PM Modi's visit shows that leadership can also be spiritual and inclusive."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting places of worship is a way to connect with the people and their beliefs. PM Modi\u2019s visit will be more than just prayers; it's about bridging hearts as well as policies."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 2,
+  "problems": [
+   "claim_not_in_source:history",
+   "no_first_person"
+  ],
+  "text": "Visiting a temple is not just about the prayer, it's about connecting with history and community. PM Modi\u2019s visit will be seen as a gesture of respect and unity."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting a temple is not just about praying; it's about connecting with the community and honoring traditions. PM Modi's visit will likely strengthen ties and inspire faith."
+ },
+ {
+  "topic": "Hindu",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting temples is a way to connect with the people and their traditions. It shows that service is not just about policy, but also about presence and respect."
+ },
+ {
+  "topic": "Hindu",
+  "skipped": true
+ },
+ {
+  "topic": "Tech",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Minecraft's new Deep Freeze update is coming soon, promising icy landscapes and survival challenges. Winter is coming, and it looks like a blast to build in."
+ },
+ {
+  "topic": "Tech",
+  "cand": 3,
+  "problems": [
+   "exclaim",
+   "no_first_person"
+  ],
+  "text": "Minecraft's Deep Freeze update is coming soon, promising new challenges and survival modes that should keep players busy for months. Exciting times ahead for those who love the cold!"
+ },
+ {
+  "topic": "Tech",
+  "cand": 4,
+  "problems": [
+   "exclaim",
+   "no_first_person"
+  ],
+  "text": "Exciting times for Minecraft fans! The Deep Freeze update promises more snow, ice, and winter fun right this month. Winter is coming, and so are some new blocks."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 0,
+  "problems": [
+   "claim_not_in_source:everyone",
+   "no_first_person"
+  ],
+  "text": "The 'man-eater' tiger escape in Vandalur Zoo has everyone on edge. Quick response with drones and armed cops shows how seriously they take safety now."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "The 'man-eater' tiger's escape in Vandalur Zoo is a stark reminder of the fragility of captive conditions. Quick response with drones and armed police shows how seriously they take this threat to public safety."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 3,
+  "problems": [
+   "claim_not_in_source:everyone"
+  ],
+  "text": "A tiger escaped from Vandalur Zoo, and now the whole city is on edge. Drones and armed police are there to keep everyone safe. It feels like a movie, but we hope it stays fiction."
+ },
+ {
+  "topic": "Chennai",
+  "cand": 4,
+  "problems": [
+   "claim_not_in_source:always"
+  ],
+  "text": "The tiger's escape is a wake-up call for zoo security. We need more than just walls; we need vigilance and quick response. Safety first, always."
+ },
+ {
+  "topic": "Fun",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Shraddha Kapoor's film is off to a strong start, with advance bookings growing and already earning over 2.5 crore before the first show on Saturday. It feels like a good omen for what promises to be an exciting weekend at the cinema."
+ },
+ {
+  "topic": "Fun",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Shraddha Kapoor's film is already breaking records even before the first show, and that's exciting. Word of mouth and genuine interest can move mountains, one ticket at a time."
+ },
+ {
+  "topic": "Fun",
+  "cand": 2,
+  "problems": [
+   "name_not_in_source:Bollywood",
+   "claim_not_in_source:always"
+  ],
+  "text": "Shraddha Kapoor's film is off to a roaring start, and I'm not just saying that because it's fun. The buzz before the first show is always exciting, but these numbers are impressive even by Bollywood standards."
+ },
+ {
+  "topic": "Fun",
+  "cand": 3,
+  "problems": [
+   "dash",
+   "exclaim",
+   "no_first_person"
+  ],
+  "text": "The moment a movie is not about the star but the story, that's when it becomes something special. Shraddha Kapoor's film is already making waves before even opening\u2014exciting times ahead!"
+ },
+ {
+  "topic": "Fun",
+  "cand": 4,
+  "problems": [
+   "name_not_in_source:Friday",
+   "no_first_person"
+  ],
+  "text": "The moment the lights dim, so do ticket prices for Eetha. It's a Friday phenomenon that grows with anticipation. Shraddha Kapoor has already captured hearts and wallets before the film even starts."
+ },
+ {
+  "topic": "Fun",
+  "skipped": true
+ },
+ {
+  "topic": "Health",
+  "cand": 0,
+  "problems": [
+   "words:16",
+   "sentences:1",
+   "no_first_person"
+  ],
+  "text": "Blood sugar is trickier than just what you eat; stress, sleep, and even some medications can\u6084\u6084\u66ff\u6362\u4e3a\u66f4\u52a0\u76f4\u63a5\u7684\u8868\u8fbe\u65b9\u5f0f\uff1a\u7761\u7720\uff0c\u751a\u81f3\u67d0\u4e9b\u836f\u7269\u4e5f\u4f1a\u6084\u6084\u5f71\u54cd\u8840\u7cd6\u6c34\u5e73\u3002"
+ },
+ {
+  "topic": "Health",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Blood sugar is not just about what you eat; stress, sleep, and even the color of your walls can play a role. Mindful living matters as much as mindful eating."
+ },
+ {
+  "topic": "Health",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Blood sugar is more than just what you eat; stress, sleep, and even certain medications can quietly spike it. Know the full picture to really manage well."
+ },
+ {
+  "topic": "Startups",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Venture capital is flowing and startups are growing, but the real success will be in creating lasting value for India. Deals happen fast; building a company takes time."
+ },
+ {
+  "topic": "Startups",
+  "cand": 1,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "VCs and buyers are showing interest, but it's early to call this a trend. Startups need more than short-term funding bursts to build lasting businesses."
+ },
+ {
+  "topic": "Startups",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "This week saw a flurry of investments and deals in Indian startups, showing the ecosystem is alive and growing. Every new funding story is another step towards bigger dreams being realized."
+ },
+ {
+  "topic": "Startups",
+  "cand": 4,
+  "problems": [
+   "claim_not_in_source:always",
+   "no_first_person"
+  ],
+  "text": "Venture capitalists are still betting big on Indian startups, even if the headlines seem quiet. Growth and innovation do not always scream for attention."
+ },
+ {
+  "topic": "Auto",
+  "cand": 0,
+  "problems": [
+   "sentences:1",
+   "name_not_in_source:SUV",
+   "name_not_in_source:Indian",
+   "name_not_in_source:German"
+  ],
+  "text": "BMW's latest electric SUV could soon join the Indian roads, and I'm curious if it will bring the same blend of German precision and modern tech to our cities."
+ },
+ {
+  "topic": "Auto",
+  "cand": 1,
+  "problems": [
+   "name_not_in_source:SUV"
+  ],
+  "text": "BMW's latest electric SUV is making waves in India, and I wonder if the buzz is about to turn into reality. Patents often mean a launch is closer than we think."
+ },
+ {
+  "topic": "Auto",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "BMW's new iX4 could be coming to India soon, as seen from the patents. It\u2019s exciting to think of more electric options for local roads."
+ },
+ {
+  "topic": "Auto",
+  "cand": 3,
+  "problems": [
+   "name_not_in_source:SUV",
+   "claim_not_in_source:always"
+  ],
+  "text": "BMW's latest electric SUV is getting closer to India, and I wonder if it will come as the iX4 or under a different name. The wait is almost over, and that always feels exciting."
+ },
+ {
+  "topic": "Auto",
+  "cand": 4,
+  "problems": [
+   "sentences:1",
+   "name_not_in_source:SUV"
+  ],
+  "text": "BMW's latest electric SUV could soon join India's roads, and I'm curious about how it balances performance with practicality in our climate."
+ },
+ {
+  "topic": "Auto",
+  "skipped": true
+ },
+ {
+  "topic": "Food",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Getting a food license online seems like progress. But the real test is how user-friendly and quick it actually is for small businesses."
+ },
+ {
+  "topic": "Food",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Getting a food license online is one less barrier for new eateries, but it's just the first step. The real challenge lies in quality and consistency."
+ },
+ {
+  "topic": "Food",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Getting a food license online is one less hurdle for a new restaurant. But the real challenge lies in keeping standards high once you have that license."
+ },
+ {
+  "topic": "Food",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Getting a food license online is one less hurdle for small eateries. Digital processes can make the difference between surviving and thriving in a crowded market."
+ },
+ {
+  "topic": "Travel",
+  "cand": 0,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting Kerala and Tamil Nadu, the PM will launch projects worth Rs 16,450 crore. It's not just about spending money; it's about showing commitment to regions that need it."
+ },
+ {
+  "topic": "Travel",
+  "cand": 1,
+  "problems": [
+   "name_not_in_source:Prime",
+   "name_not_in_source:Minister",
+   "no_first_person"
+  ],
+  "text": "Visiting Kerala and Tamil Nadu, Prime Minister Modi will launch projects worth Rs 16,450 crore. Infrastructure and development are key, but seeing the impact in person matters too."
+ },
+ {
+  "topic": "Travel",
+  "cand": 2,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visits like these bring more than just announcements; they show that the work matters to someone. Projects worth crores are a promise of development, but it's the small improvements on the ground that count."
+ },
+ {
+  "topic": "Travel",
+  "cand": 3,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting Kerala and Tamil Nadu, Modi aims to kickstart projects that could bring much-needed work. It's not just about the money; it's about people's lives."
+ },
+ {
+  "topic": "Travel",
+  "cand": 4,
+  "problems": [
+   "no_first_person"
+  ],
+  "text": "Visiting Kerala and Tamil Nadu, launching big projects, PM Modi is showing the north and south that they are equally important. The roads might be better tomorrow because he came today."
+ },
+ {
+  "topic": "Travel",
+  "skipped": true
+ },
+ {
+  "day_check": {
+   "duplicate_openers": [],
+   "topics_written": 7,
+   "topics_picked": 12
+  }
+ }
+]
